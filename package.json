@@ -1,0 +1,13 @@
+{
+  "name": "mymap-app",
+  "version": "1.0.0",
+  "description": "Simple map app for Linux",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "electron": "^28.0.0"
+  }
+}
